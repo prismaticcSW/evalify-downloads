@@ -4,6 +4,8 @@ Evalify is a free chess app for Windows and Mac. It reviews your games, coaches 
 
 **This is an early test version, so expect some bugs.**
 
+Current version: 0.1.0 early test (December 31, 2026)
+
 | Your computer | Download |
 |---|---|
 | Windows 10 or 11 | [Evalify-windows-x64-setup.exe](https://github.com/prismaticcSW/evalify-downloads/releases/download/v0.1.0-test/Evalify-windows-x64-setup.exe) |
